@@ -22,7 +22,8 @@
 
 - 프런트엔드: `npm run check-types`, `npm test`, `npm run build`
 - Rust: `cargo fmt --check --manifest-path src-tauri/Cargo.toml`,
-  `cargo test --manifest-path src-tauri/Cargo.toml`
+  `cargo gc test --manifest-path src-tauri/Cargo.toml`
+- Run Cargo through cargo gc: `cargo gc build`, `cargo gc test`, `cargo gc clippy`, and so on.
 - 데스크탑 통합: `npm run tauri build -- --debug --no-bundle`
 
 ## Documentation
