@@ -35,9 +35,11 @@ npm run dev
 npm run check-types
 npm test
 npm run build
-cargo test --manifest-path src-tauri/Cargo.toml
+cargo gc test --manifest-path src-tauri/Cargo.toml
 npm run tauri build -- --debug --no-bundle
 ```
+
+Cargo 명령은 빌드 산출물(`target/`)이 계속 커지지 않도록 [cargo-gc](https://github.com/leostera/cargo-gc)로 실행합니다. `brew tap leostera/cargo-gc https://github.com/leostera/cargo-gc && brew install leostera/cargo-gc/cargo-gc` 또는 `cargo install cargo-gc --locked`로 설치합니다.
 
 ## 아키텍처
 
